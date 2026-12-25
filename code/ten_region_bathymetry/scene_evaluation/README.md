@@ -15,9 +15,9 @@ CUDEM bathymetric range, and out-of-training-range model predictions are retaine
 so extrapolation errors remain visible in the metrics.
 
 ```powershell
-& 'D:\Python\Anaconda3\envs\env1\python.exe' scripts/ten_region_bathymetry/scene_evaluation/run.py qc --main-run-id 20261007T003000Z_cudem_anchor
-& 'D:\Python\Anaconda3\envs\env1\python.exe' scripts/ten_region_bathymetry/scene_evaluation/run.py run --main-run-id 20261007T003000Z_cudem_anchor
-& 'D:\Python\Anaconda3\envs\env1\python.exe' scripts/ten_region_bathymetry/scene_evaluation/run.py report --main-run-id 20261007T003000Z_cudem_anchor
+& 'D:\Python\Anaconda3\envs\env1\python.exe' code/ten_region_bathymetry/scene_evaluation/run.py qc --main-run-id 20261007T003000Z_cudem_anchor
+& 'D:\Python\Anaconda3\envs\env1\python.exe' code/ten_region_bathymetry/scene_evaluation/run.py run --main-run-id 20261007T003000Z_cudem_anchor
+& 'D:\Python\Anaconda3\envs\env1\python.exe' code/ten_region_bathymetry/scene_evaluation/run.py report --main-run-id 20261007T003000Z_cudem_anchor
 ```
 
 Metrics and figures are written under:
